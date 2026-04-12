@@ -1,0 +1,44 @@
+{
+  "name": "stocks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node index.ts",
+    "debug": "ts-node debug-nse.ts",
+    "build": "tsc",
+    "serve": "node dist/index.js",
+    "pm2:deploy": "tsc && pm2 restart NSEFutureStockScanner",
+    "pm2:start": "pm2 start ./dist/index.js --name NSEFutureStockScanner --interpreter ts-node",
+    "pm2:restart": "pm2 restart NSEFutureStockScanner",
+    "pm2:stop": "pm2 stop NSEFutureStockScanner",
+    "pm2:delete": "pm2 delete NSEFutureStockScanner",
+    "pm2-debug:start": "pm2 start ./dist/debug-nse.js --name NSEFutureTop20StockScanner --interpreter ts-node --no-daemon",
+    "pm2-debug:restart": "pm2 restart NSEFutureTop20StockScanner",
+    "pm2-debug:stop": "pm2 stop NSEFutureTop20StockScanner",
+    "pm2-debug:delete": "pm2 delete NSEFutureTop20StockScanner"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/tough-cookie": "^4.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@types/puppeteer": "^7.0.4",
+    "axios": "^0.27.2",
+    "axios-cookiejar-support": "^1.0.1",
+    "console-table-printer": "^2.14.6",
+    "dayjs": "^1.11.13",
+    "moment-timezone": "^0.6.0",
+    "node-cron": "^4.2.1",
+    "node-localstorage": "^3.0.5",
+    "puppeteer": "^24.17.1",
+    "totp-generator": "^1.0.0",
+    "tough-cookie": "^5.1.2"
+  }
+}

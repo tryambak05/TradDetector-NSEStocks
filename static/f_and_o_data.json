@@ -1,0 +1,1153 @@
+{
+    "data": {
+        "IndexList": [
+            {
+                "underlying": "Nifty 50",
+                "symbol": "NIFTY",
+                "serialNumber": 1
+            },
+            {
+                "underlying": "Nifty BANK",
+                "symbol": "BANKNIFTY",
+                "serialNumber": 2
+            },
+            {
+                "underlying": "Nifty FINANCIAL SERVICES",
+                "symbol": "FINNIFTY",
+                "serialNumber": 3
+            },
+            {
+                "underlying": "Nifty MIDCAP SELECT",
+                "symbol": "MIDCPNIFTY",
+                "serialNumber": 4
+            },
+            {
+                "underlying": "Nifty NEXT 50",
+                "symbol": "NIFTYNXT50",
+                "serialNumber": 5
+            }
+        ],
+        "UnderlyingList": [
+            {
+                "underlying": "360 ONE WAM LIMITED",
+                "symbol": "360ONE",
+                "serialNumber": 1
+            },
+            {
+                "underlying": "ABB India Limited",
+                "symbol": "ABB",
+                "serialNumber": 2
+            },
+            {
+                "underlying": "ACC Limited",
+                "symbol": "ACC",
+                "serialNumber": 3
+            },
+            {
+                "underlying": "APL Apollo Tubes Limited",
+                "symbol": "APLAPOLLO",
+                "serialNumber": 4
+            },
+            {
+                "underlying": "AU Small Finance Bank Limited",
+                "symbol": "AUBANK",
+                "serialNumber": 5
+            },
+            {
+                "underlying": "Aarti Industries Limited",
+                "symbol": "AARTIIND",
+                "serialNumber": 6
+            },
+            {
+                "underlying": "Adani Energy Solutions Limited",
+                "symbol": "ADANIENSOL",
+                "serialNumber": 7
+            },
+            {
+                "underlying": "Adani Enterprises Limited",
+                "symbol": "ADANIENT",
+                "serialNumber": 8
+            },
+            {
+                "underlying": "Adani Green Energy Limited",
+                "symbol": "ADANIGREEN",
+                "serialNumber": 9
+            },
+            {
+                "underlying": "Adani Ports and Special Economic Zone Limited",
+                "symbol": "ADANIPORTS",
+                "serialNumber": 10
+            },
+            {
+                "underlying": "Adani Total Gas Limited",
+                "symbol": "ATGL",
+                "serialNumber": 11
+            },
+            {
+                "underlying": "Aditya Birla Capital Limited",
+                "symbol": "ABCAPITAL",
+                "serialNumber": 12
+            },
+            {
+                "underlying": "Aditya Birla Fashion and Retail Limited",
+                "symbol": "ABFRL",
+                "serialNumber": 13
+            },
+            {
+                "underlying": "Alkem Laboratories Limited",
+                "symbol": "ALKEM",
+                "serialNumber": 14
+            },
+            {
+                "underlying": "Amber Enterprises India Limited",
+                "symbol": "AMBER",
+                "serialNumber": 15
+            },
+            {
+                "underlying": "Ambuja Cements Limited",
+                "symbol": "AMBUJACEM",
+                "serialNumber": 16
+            },
+            {
+                "underlying": "Angel One Limited",
+                "symbol": "ANGELONE",
+                "serialNumber": 17
+            },
+            {
+                "underlying": "Apollo Hospitals Enterprise Limited",
+                "symbol": "APOLLOHOSP",
+                "serialNumber": 18
+            },
+            {
+                "underlying": "Ashok Leyland Limited",
+                "symbol": "ASHOKLEY",
+                "serialNumber": 19
+            },
+            {
+                "underlying": "Asian Paints Limited",
+                "symbol": "ASIANPAINT",
+                "serialNumber": 20
+            },
+            {
+                "underlying": "Astral Limited",
+                "symbol": "ASTRAL",
+                "serialNumber": 21
+            },
+            {
+                "underlying": "Aurobindo Pharma Limited",
+                "symbol": "AUROPHARMA",
+                "serialNumber": 22
+            },
+            {
+                "underlying": "Avenue Supermarts Limited",
+                "symbol": "DMART",
+                "serialNumber": 23
+            },
+            {
+                "underlying": "Axis Bank Limited",
+                "symbol": "AXISBANK",
+                "serialNumber": 24
+            },
+            {
+                "underlying": "BIRLASOFT LIMITED",
+                "symbol": "BSOFT",
+                "serialNumber": 25
+            },
+            {
+                "underlying": "BSE Limited",
+                "symbol": "BSE",
+                "serialNumber": 26
+            },
+            {
+                "underlying": "Bajaj Auto Limited",
+                "symbol": "BAJAJ-AUTO",
+                "serialNumber": 27
+            },
+            {
+                "underlying": "Bajaj Finance Limited",
+                "symbol": "BAJFINANCE",
+                "serialNumber": 28
+            },
+            {
+                "underlying": "Bajaj Finserv Limited",
+                "symbol": "BAJAJFINSV",
+                "serialNumber": 29
+            },
+            {
+                "underlying": "Balkrishna Industries Limited",
+                "symbol": "BALKRISIND",
+                "serialNumber": 30
+            },
+            {
+                "underlying": "Bandhan Bank Limited",
+                "symbol": "BANDHANBNK",
+                "serialNumber": 31
+            },
+            {
+                "underlying": "Bank of Baroda",
+                "symbol": "BANKBARODA",
+                "serialNumber": 32
+            },
+            {
+                "underlying": "Bank of India",
+                "symbol": "BANKINDIA",
+                "serialNumber": 33
+            },
+            {
+                "underlying": "Bharat Dynamics Limited",
+                "symbol": "BDL",
+                "serialNumber": 34
+            },
+            {
+                "underlying": "Bharat Electronics Limited",
+                "symbol": "BEL",
+                "serialNumber": 35
+            },
+            {
+                "underlying": "Bharat Forge Limited",
+                "symbol": "BHARATFORG",
+                "serialNumber": 36
+            },
+            {
+                "underlying": "Bharat Heavy Electricals Limited",
+                "symbol": "BHEL",
+                "serialNumber": 37
+            },
+            {
+                "underlying": "Bharat Petroleum Corporation Limited",
+                "symbol": "BPCL",
+                "serialNumber": 38
+            },
+            {
+                "underlying": "Bharti Airtel Limited",
+                "symbol": "BHARTIARTL",
+                "serialNumber": 39
+            },
+            {
+                "underlying": "Biocon Limited",
+                "symbol": "BIOCON",
+                "serialNumber": 40
+            },
+            {
+                "underlying": "Blue Star Limited",
+                "symbol": "BLUESTARCO",
+                "serialNumber": 41
+            },
+            {
+                "underlying": "Bosch Limited",
+                "symbol": "BOSCHLTD",
+                "serialNumber": 42
+            },
+            {
+                "underlying": "Britannia Industries Limited",
+                "symbol": "BRITANNIA",
+                "serialNumber": 43
+            },
+            {
+                "underlying": "CESC Limited",
+                "symbol": "CESC",
+                "serialNumber": 44
+            },
+            {
+                "underlying": "CG Power and Industrial Solutions Limited",
+                "symbol": "CGPOWER",
+                "serialNumber": 45
+            },
+            {
+                "underlying": "Canara Bank",
+                "symbol": "CANBK",
+                "serialNumber": 46
+            },
+            {
+                "underlying": "Central Depository Services (India) Limited",
+                "symbol": "CDSL",
+                "serialNumber": 47
+            },
+            {
+                "underlying": "Chambal Fertilizers & Chemicals Limited",
+                "symbol": "CHAMBLFERT",
+                "serialNumber": 48
+            },
+            {
+                "underlying": "Cholamandalam Investment and Finance Company Limited",
+                "symbol": "CHOLAFIN",
+                "serialNumber": 49
+            },
+            {
+                "underlying": "Cipla Limited",
+                "symbol": "CIPLA",
+                "serialNumber": 50
+            },
+            {
+                "underlying": "Coal India Limited",
+                "symbol": "COALINDIA",
+                "serialNumber": 51
+            },
+            {
+                "underlying": "Coforge Limited",
+                "symbol": "COFORGE",
+                "serialNumber": 52
+            },
+            {
+                "underlying": "Colgate Palmolive (India) Limited",
+                "symbol": "COLPAL",
+                "serialNumber": 53
+            },
+            {
+                "underlying": "Computer Age Management Services Limited",
+                "symbol": "CAMS",
+                "serialNumber": 54
+            },
+            {
+                "underlying": "Container Corporation of India Limited",
+                "symbol": "CONCOR",
+                "serialNumber": 55
+            },
+            {
+                "underlying": "Crompton Greaves Consumer Electricals Limited",
+                "symbol": "CROMPTON",
+                "serialNumber": 56
+            },
+            {
+                "underlying": "Cummins India Limited",
+                "symbol": "CUMMINSIND",
+                "serialNumber": 57
+            },
+            {
+                "underlying": "Cyient Limited",
+                "symbol": "CYIENT",
+                "serialNumber": 58
+            },
+            {
+                "underlying": "DLF Limited",
+                "symbol": "DLF",
+                "serialNumber": 59
+            },
+            {
+                "underlying": "Dabur India Limited",
+                "symbol": "DABUR",
+                "serialNumber": 60
+            },
+            {
+                "underlying": "Dalmia Bharat Limited",
+                "symbol": "DALBHARAT",
+                "serialNumber": 61
+            },
+            {
+                "underlying": "Delhivery Limited",
+                "symbol": "DELHIVERY",
+                "serialNumber": 62
+            },
+            {
+                "underlying": "Divi's Laboratories Limited",
+                "symbol": "DIVISLAB",
+                "serialNumber": 63
+            },
+            {
+                "underlying": "Dixon Technologies (India) Limited",
+                "symbol": "DIXON",
+                "serialNumber": 64
+            },
+            {
+                "underlying": "Dr. Reddy's Laboratories Limited",
+                "symbol": "DRREDDY",
+                "serialNumber": 65
+            },
+            {
+                "underlying": "ETERNAL LIMITED",
+                "symbol": "ETERNAL",
+                "serialNumber": 66
+            },
+            {
+                "underlying": "Eicher Motors Limited",
+                "symbol": "EICHERMOT",
+                "serialNumber": 67
+            },
+            {
+                "underlying": "Exide Industries Limited",
+                "symbol": "EXIDEIND",
+                "serialNumber": 68
+            },
+            {
+                "underlying": "FSN E-Commerce Ventures Limited",
+                "symbol": "NYKAA",
+                "serialNumber": 69
+            },
+            {
+                "underlying": "Fortis Healthcare Limited",
+                "symbol": "FORTIS",
+                "serialNumber": 70
+            },
+            {
+                "underlying": "GAIL (India) Limited",
+                "symbol": "GAIL",
+                "serialNumber": 71
+            },
+            {
+                "underlying": "GMR AIRPORTS LIMITED",
+                "symbol": "GMRAIRPORT",
+                "serialNumber": 72
+            },
+            {
+                "underlying": "Glenmark Pharmaceuticals Limited",
+                "symbol": "GLENMARK",
+                "serialNumber": 73
+            },
+            {
+                "underlying": "Godrej Consumer Products Limited",
+                "symbol": "GODREJCP",
+                "serialNumber": 74
+            },
+            {
+                "underlying": "Godrej Properties Limited",
+                "symbol": "GODREJPROP",
+                "serialNumber": 75
+            },
+            {
+                "underlying": "Granules India Limited",
+                "symbol": "GRANULES",
+                "serialNumber": 76
+            },
+            {
+                "underlying": "Grasim Industries Limited",
+                "symbol": "GRASIM",
+                "serialNumber": 77
+            },
+            {
+                "underlying": "HCL Technologies Limited",
+                "symbol": "HCLTECH",
+                "serialNumber": 78
+            },
+            {
+                "underlying": "HDFC Asset Management Company Limited",
+                "symbol": "HDFCAMC",
+                "serialNumber": 79
+            },
+            {
+                "underlying": "HDFC Bank Limited",
+                "symbol": "HDFCBANK",
+                "serialNumber": 80
+            },
+            {
+                "underlying": "HDFC Life Insurance Company Limited",
+                "symbol": "HDFCLIFE",
+                "serialNumber": 81
+            },
+            {
+                "underlying": "HFCL Limited",
+                "symbol": "HFCL",
+                "serialNumber": 82
+            },
+            {
+                "underlying": "Havells India Limited",
+                "symbol": "HAVELLS",
+                "serialNumber": 83
+            },
+            {
+                "underlying": "Hero MotoCorp Limited",
+                "symbol": "HEROMOTOCO",
+                "serialNumber": 84
+            },
+            {
+                "underlying": "Hindalco Industries Limited",
+                "symbol": "HINDALCO",
+                "serialNumber": 85
+            },
+            {
+                "underlying": "Hindustan Aeronautics Limited",
+                "symbol": "HAL",
+                "serialNumber": 86
+            },
+            {
+                "underlying": "Hindustan Copper Limited",
+                "symbol": "HINDCOPPER",
+                "serialNumber": 87
+            },
+            {
+                "underlying": "Hindustan Petroleum Corporation Limited",
+                "symbol": "HINDPETRO",
+                "serialNumber": 88
+            },
+            {
+                "underlying": "Hindustan Unilever Limited",
+                "symbol": "HINDUNILVR",
+                "serialNumber": 89
+            },
+            {
+                "underlying": "Hindustan Zinc Limited",
+                "symbol": "HINDZINC",
+                "serialNumber": 90
+            },
+            {
+                "underlying": "Housing & Urban Development Corporation Limited",
+                "symbol": "HUDCO",
+                "serialNumber": 91
+            },
+            {
+                "underlying": "ICICI Bank Limited",
+                "symbol": "ICICIBANK",
+                "serialNumber": 92
+            },
+            {
+                "underlying": "ICICI Lombard General Insurance Company Limited",
+                "symbol": "ICICIGI",
+                "serialNumber": 93
+            },
+            {
+                "underlying": "ICICI Prudential Life Insurance Company Limited",
+                "symbol": "ICICIPRULI",
+                "serialNumber": 94
+            },
+            {
+                "underlying": "IDFC First Bank Limited",
+                "symbol": "IDFCFIRSTB",
+                "serialNumber": 95
+            },
+            {
+                "underlying": "IIFL Finance Limited",
+                "symbol": "IIFL",
+                "serialNumber": 96
+            },
+            {
+                "underlying": "IRB Infrastructure Developers Limited",
+                "symbol": "IRB",
+                "serialNumber": 97
+            },
+            {
+                "underlying": "ITC Limited",
+                "symbol": "ITC",
+                "serialNumber": 98
+            },
+            {
+                "underlying": "Indian Bank",
+                "symbol": "INDIANB",
+                "serialNumber": 99
+            },
+            {
+                "underlying": "Indian Energy Exchange Limited",
+                "symbol": "IEX",
+                "serialNumber": 100
+            },
+            {
+                "underlying": "Indian Oil Corporation Limited",
+                "symbol": "IOC",
+                "serialNumber": 101
+            },
+            {
+                "underlying": "Indian Railway Catering And Tourism Corporation Limited",
+                "symbol": "IRCTC",
+                "serialNumber": 102
+            },
+            {
+                "underlying": "Indian Railway Finance Corporation Limited",
+                "symbol": "IRFC",
+                "serialNumber": 103
+            },
+            {
+                "underlying": "Indian Renewable Energy Development Agency Limited",
+                "symbol": "IREDA",
+                "serialNumber": 104
+            },
+            {
+                "underlying": "Indraprastha Gas Limited",
+                "symbol": "IGL",
+                "serialNumber": 105
+            },
+            {
+                "underlying": "Indus Towers Limited",
+                "symbol": "INDUSTOWER",
+                "serialNumber": 106
+            },
+            {
+                "underlying": "IndusInd Bank Limited",
+                "symbol": "INDUSINDBK",
+                "serialNumber": 107
+            },
+            {
+                "underlying": "Info Edge (India) Limited",
+                "symbol": "NAUKRI",
+                "serialNumber": 108
+            },
+            {
+                "underlying": "Infosys Limited",
+                "symbol": "INFY",
+                "serialNumber": 109
+            },
+            {
+                "underlying": "Inox Wind Limited",
+                "symbol": "INOXWIND",
+                "serialNumber": 110
+            },
+            {
+                "underlying": "InterGlobe Aviation Limited",
+                "symbol": "INDIGO",
+                "serialNumber": 111
+            },
+            {
+                "underlying": "JSW Energy Limited",
+                "symbol": "JSWENERGY",
+                "serialNumber": 112
+            },
+            {
+                "underlying": "JSW Steel Limited",
+                "symbol": "JSWSTEEL",
+                "serialNumber": 113
+            },
+            {
+                "underlying": "Jindal Stainless Limited",
+                "symbol": "JSL",
+                "serialNumber": 114
+            },
+            {
+                "underlying": "Jindal Steel & Power Limited",
+                "symbol": "JINDALSTEL",
+                "serialNumber": 115
+            },
+            {
+                "underlying": "Jio Financial Services Limited",
+                "symbol": "JIOFIN",
+                "serialNumber": 116
+            },
+            {
+                "underlying": "Jubilant Foodworks Limited",
+                "symbol": "JUBLFOOD",
+                "serialNumber": 117
+            },
+            {
+                "underlying": "KEI Industries Limited",
+                "symbol": "KEI",
+                "serialNumber": 118
+            },
+            {
+                "underlying": "KPIT Technologies Limited",
+                "symbol": "KPITTECH",
+                "serialNumber": 119
+            },
+            {
+                "underlying": "Kalyan Jewellers India Limited",
+                "symbol": "KALYANKJIL",
+                "serialNumber": 120
+            },
+            {
+                "underlying": "Kaynes Technology India Limited",
+                "symbol": "KAYNES",
+                "serialNumber": 121
+            },
+            {
+                "underlying": "Kfin Technologies Limited",
+                "symbol": "KFINTECH",
+                "serialNumber": 122
+            },
+            {
+                "underlying": "Kotak Mahindra Bank Limited",
+                "symbol": "KOTAKBANK",
+                "serialNumber": 123
+            },
+            {
+                "underlying": "L&T Finance Limited",
+                "symbol": "LTF",
+                "serialNumber": 124
+            },
+            {
+                "underlying": "LIC Housing Finance Limited",
+                "symbol": "LICHSGFIN",
+                "serialNumber": 125
+            },
+            {
+                "underlying": "LTIMindtree Limited",
+                "symbol": "LTIM",
+                "serialNumber": 126
+            },
+            {
+                "underlying": "Larsen & Toubro Limited",
+                "symbol": "LT",
+                "serialNumber": 127
+            },
+            {
+                "underlying": "Laurus Labs Limited",
+                "symbol": "LAURUSLABS",
+                "serialNumber": 128
+            },
+            {
+                "underlying": "Life Insurance Corporation Of India",
+                "symbol": "LICI",
+                "serialNumber": 129
+            },
+            {
+                "underlying": "Lupin Limited",
+                "symbol": "LUPIN",
+                "serialNumber": 130
+            },
+            {
+                "underlying": "Macrotech Developers Limited",
+                "symbol": "LODHA",
+                "serialNumber": 131
+            },
+            {
+                "underlying": "Mahanagar Gas Limited",
+                "symbol": "MGL",
+                "serialNumber": 132
+            },
+            {
+                "underlying": "Mahindra & Mahindra Financial Services Limited",
+                "symbol": "M&MFIN",
+                "serialNumber": 133
+            },
+            {
+                "underlying": "Mahindra & Mahindra Limited",
+                "symbol": "M&M",
+                "serialNumber": 134
+            },
+            {
+                "underlying": "Manappuram Finance Limited",
+                "symbol": "MANAPPURAM",
+                "serialNumber": 135
+            },
+            {
+                "underlying": "Mankind Pharma Limited",
+                "symbol": "MANKIND",
+                "serialNumber": 136
+            },
+            {
+                "underlying": "Marico Limited",
+                "symbol": "MARICO",
+                "serialNumber": 137
+            },
+            {
+                "underlying": "Maruti Suzuki India Limited",
+                "symbol": "MARUTI",
+                "serialNumber": 138
+            },
+            {
+                "underlying": "Max Financial Services Limited",
+                "symbol": "MFSL",
+                "serialNumber": 139
+            },
+            {
+                "underlying": "Max Healthcare Institute Limited",
+                "symbol": "MAXHEALTH",
+                "serialNumber": 140
+            },
+            {
+                "underlying": "Mazagon Dock Shipbuilders Limited",
+                "symbol": "MAZDOCK",
+                "serialNumber": 141
+            },
+            {
+                "underlying": "MphasiS Limited",
+                "symbol": "MPHASIS",
+                "serialNumber": 142
+            },
+            {
+                "underlying": "Multi Commodity Exchange of India Limited",
+                "symbol": "MCX",
+                "serialNumber": 143
+            },
+            {
+                "underlying": "Muthoot Finance Limited",
+                "symbol": "MUTHOOTFIN",
+                "serialNumber": 144
+            },
+            {
+                "underlying": "NBCC (India) Limited",
+                "symbol": "NBCC",
+                "serialNumber": 145
+            },
+            {
+                "underlying": "NCC Limited",
+                "symbol": "NCC",
+                "serialNumber": 146
+            },
+            {
+                "underlying": "NHPC Limited",
+                "symbol": "NHPC",
+                "serialNumber": 147
+            },
+            {
+                "underlying": "NMDC Limited",
+                "symbol": "NMDC",
+                "serialNumber": 148
+            },
+            {
+                "underlying": "NTPC Limited",
+                "symbol": "NTPC",
+                "serialNumber": 149
+            },
+            {
+                "underlying": "National Aluminium Company Limited",
+                "symbol": "NATIONALUM",
+                "serialNumber": 150
+            },
+            {
+                "underlying": "Nestle India Limited",
+                "symbol": "NESTLEIND",
+                "serialNumber": 151
+            },
+            {
+                "underlying": "Oberoi Realty Limited",
+                "symbol": "OBEROIRLTY",
+                "serialNumber": 152
+            },
+            {
+                "underlying": "Oil & Natural Gas Corporation Limited",
+                "symbol": "ONGC",
+                "serialNumber": 153
+            },
+            {
+                "underlying": "Oil India Limited",
+                "symbol": "OIL",
+                "serialNumber": 154
+            },
+            {
+                "underlying": "One 97 Communications Limited",
+                "symbol": "PAYTM",
+                "serialNumber": 155
+            },
+            {
+                "underlying": "Oracle Financial Services Software Limited",
+                "symbol": "OFSS",
+                "serialNumber": 156
+            },
+            {
+                "underlying": "PB Fintech Limited",
+                "symbol": "POLICYBZR",
+                "serialNumber": 157
+            },
+            {
+                "underlying": "PG Electroplast Limited",
+                "symbol": "PGEL",
+                "serialNumber": 158
+            },
+            {
+                "underlying": "PI Industries Limited",
+                "symbol": "PIIND",
+                "serialNumber": 159
+            },
+            {
+                "underlying": "PNB Housing Finance Limited",
+                "symbol": "PNBHOUSING",
+                "serialNumber": 160
+            },
+            {
+                "underlying": "Page Industries Limited",
+                "symbol": "PAGEIND",
+                "serialNumber": 161
+            },
+            {
+                "underlying": "Patanjali Foods Limited",
+                "symbol": "PATANJALI",
+                "serialNumber": 162
+            },
+            {
+                "underlying": "Persistent Systems Limited",
+                "symbol": "PERSISTENT",
+                "serialNumber": 163
+            },
+            {
+                "underlying": "Petronet LNG Limited",
+                "symbol": "PETRONET",
+                "serialNumber": 164
+            },
+            {
+                "underlying": "Pidilite Industries Limited",
+                "symbol": "PIDILITIND",
+                "serialNumber": 165
+            },
+            {
+                "underlying": "Piramal Enterprises Limited",
+                "symbol": "PEL",
+                "serialNumber": 166
+            },
+            {
+                "underlying": "Piramal Pharma Limited",
+                "symbol": "PPLPHARMA",
+                "serialNumber": 167
+            },
+            {
+                "underlying": "Polycab India Limited",
+                "symbol": "POLYCAB",
+                "serialNumber": 168
+            },
+            {
+                "underlying": "Poonawalla Fincorp Limited",
+                "symbol": "POONAWALLA",
+                "serialNumber": 169
+            },
+            {
+                "underlying": "Power Finance Corporation Limited",
+                "symbol": "PFC",
+                "serialNumber": 170
+            },
+            {
+                "underlying": "Power Grid Corporation of India Limited",
+                "symbol": "POWERGRID",
+                "serialNumber": 171
+            },
+            {
+                "underlying": "Prestige Estates Projects Limited",
+                "symbol": "PRESTIGE",
+                "serialNumber": 172
+            },
+            {
+                "underlying": "Punjab National Bank",
+                "symbol": "PNB",
+                "serialNumber": 173
+            },
+            {
+                "underlying": "RBL Bank Limited",
+                "symbol": "RBLBANK",
+                "serialNumber": 174
+            },
+            {
+                "underlying": "REC Limited",
+                "symbol": "RECLTD",
+                "serialNumber": 175
+            },
+            {
+                "underlying": "Rail Vikas Nigam Limited",
+                "symbol": "RVNL",
+                "serialNumber": 176
+            },
+            {
+                "underlying": "Reliance Industries Limited",
+                "symbol": "RELIANCE",
+                "serialNumber": 177
+            },
+            {
+                "underlying": "SBI Cards and Payment Services Limited",
+                "symbol": "SBICARD",
+                "serialNumber": 178
+            },
+            {
+                "underlying": "SBI Life Insurance Company Limited",
+                "symbol": "SBILIFE",
+                "serialNumber": 179
+            },
+            {
+                "underlying": "SHREE CEMENT LIMITED",
+                "symbol": "SHREECEM",
+                "serialNumber": 180
+            },
+            {
+                "underlying": "SJVN Limited",
+                "symbol": "SJVN",
+                "serialNumber": 181
+            },
+            {
+                "underlying": "SRF Limited",
+                "symbol": "SRF",
+                "serialNumber": 182
+            },
+            {
+                "underlying": "Samvardhana Motherson International Limited",
+                "symbol": "MOTHERSON",
+                "serialNumber": 183
+            },
+            {
+                "underlying": "Shriram Finance Limited",
+                "symbol": "SHRIRAMFIN",
+                "serialNumber": 184
+            },
+            {
+                "underlying": "Siemens Limited",
+                "symbol": "SIEMENS",
+                "serialNumber": 185
+            },
+            {
+                "underlying": "Solar Industries India Limited",
+                "symbol": "SOLARINDS",
+                "serialNumber": 186
+            },
+            {
+                "underlying": "Sona BLW Precision Forgings Limited",
+                "symbol": "SONACOMS",
+                "serialNumber": 187
+            },
+            {
+                "underlying": "State Bank of India",
+                "symbol": "SBIN",
+                "serialNumber": 188
+            },
+            {
+                "underlying": "Steel Authority of India Limited",
+                "symbol": "SAIL",
+                "serialNumber": 189
+            },
+            {
+                "underlying": "Sun Pharmaceutical Industries Limited",
+                "symbol": "SUNPHARMA",
+                "serialNumber": 190
+            },
+            {
+                "underlying": "Supreme Industries Limited",
+                "symbol": "SUPREMEIND",
+                "serialNumber": 191
+            },
+            {
+                "underlying": "Syngene International Limited",
+                "symbol": "SYNGENE",
+                "serialNumber": 192
+            },
+            {
+                "underlying": "TATA CONSUMER PRODUCTS LIMITED",
+                "symbol": "TATACONSUM",
+                "serialNumber": 193
+            },
+            {
+                "underlying": "TITAGARH RAIL SYSTEMS LIMITED",
+                "symbol": "TITAGARH",
+                "serialNumber": 194
+            },
+            {
+                "underlying": "TVS Motor Company Limited",
+                "symbol": "TVSMOTOR",
+                "serialNumber": 195
+            },
+            {
+                "underlying": "Tata Chemicals Limited",
+                "symbol": "TATACHEM",
+                "serialNumber": 196
+            },
+            {
+                "underlying": "Tata Communications Limited",
+                "symbol": "TATACOMM",
+                "serialNumber": 197
+            },
+            {
+                "underlying": "Tata Consultancy Services Limited",
+                "symbol": "TCS",
+                "serialNumber": 198
+            },
+            {
+                "underlying": "Tata Elxsi Limited",
+                "symbol": "TATAELXSI",
+                "serialNumber": 199
+            },
+            {
+                "underlying": "Tata Motors Limited",
+                "symbol": "TATAMOTORS",
+                "serialNumber": 200
+            },
+            {
+                "underlying": "Tata Power Company Limited",
+                "symbol": "TATAPOWER",
+                "serialNumber": 201
+            },
+            {
+                "underlying": "Tata Steel Limited",
+                "symbol": "TATASTEEL",
+                "serialNumber": 202
+            },
+            {
+                "underlying": "Tata Technologies Limited",
+                "symbol": "TATATECH",
+                "serialNumber": 203
+            },
+            {
+                "underlying": "Tech Mahindra Limited",
+                "symbol": "TECHM",
+                "serialNumber": 204
+            },
+            {
+                "underlying": "The Federal Bank  Limited",
+                "symbol": "FEDERALBNK",
+                "serialNumber": 205
+            },
+            {
+                "underlying": "The Indian Hotels Company Limited",
+                "symbol": "INDHOTEL",
+                "serialNumber": 206
+            },
+            {
+                "underlying": "The Phoenix Mills Limited",
+                "symbol": "PHOENIXLTD",
+                "serialNumber": 207
+            },
+            {
+                "underlying": "Titan Company Limited",
+                "symbol": "TITAN",
+                "serialNumber": 208
+            },
+            {
+                "underlying": "Torrent Pharmaceuticals Limited",
+                "symbol": "TORNTPHARM",
+                "serialNumber": 209
+            },
+            {
+                "underlying": "Torrent Power Limited",
+                "symbol": "TORNTPOWER",
+                "serialNumber": 210
+            },
+            {
+                "underlying": "Trent Limited",
+                "symbol": "TRENT",
+                "serialNumber": 211
+            },
+            {
+                "underlying": "Tube Investments of India Limited",
+                "symbol": "TIINDIA",
+                "serialNumber": 212
+            },
+            {
+                "underlying": "UNO Minda Limited",
+                "symbol": "UNOMINDA",
+                "serialNumber": 213
+            },
+            {
+                "underlying": "UPL Limited",
+                "symbol": "UPL",
+                "serialNumber": 214
+            },
+            {
+                "underlying": "UltraTech Cement Limited",
+                "symbol": "ULTRACEMCO",
+                "serialNumber": 215
+            },
+            {
+                "underlying": "Union Bank of India",
+                "symbol": "UNIONBANK",
+                "serialNumber": 216
+            },
+            {
+                "underlying": "United Spirits Limited",
+                "symbol": "UNITDSPR",
+                "serialNumber": 217
+            },
+            {
+                "underlying": "Varun Beverages Limited",
+                "symbol": "VBL",
+                "serialNumber": 218
+            },
+            {
+                "underlying": "Vedanta Limited",
+                "symbol": "VEDL",
+                "serialNumber": 219
+            },
+            {
+                "underlying": "Vodafone Idea Limited",
+                "symbol": "IDEA",
+                "serialNumber": 220
+            },
+            {
+                "underlying": "Voltas Limited",
+                "symbol": "VOLTAS",
+                "serialNumber": 221
+            },
+            {
+                "underlying": "Wipro Limited",
+                "symbol": "WIPRO",
+                "serialNumber": 222
+            },
+            {
+                "underlying": "Yes Bank Limited",
+                "symbol": "YESBANK",
+                "serialNumber": 223
+            },
+            {
+                "underlying": "Zydus Lifesciences Limited",
+                "symbol": "ZYDUSLIFE",
+                "serialNumber": 224
+            }
+        ]
+    }
+}
