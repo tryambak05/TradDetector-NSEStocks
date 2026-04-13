@@ -17,7 +17,8 @@
     "pm2-debug:start": "pm2 start ./dist/debug-nse.js --name NSEFutureTop20StockScanner --interpreter ts-node --no-daemon",
     "pm2-debug:restart": "pm2 restart NSEFutureTop20StockScanner",
     "pm2-debug:stop": "pm2 stop NSEFutureTop20StockScanner",
-    "pm2-debug:delete": "pm2 delete NSEFutureTop20StockScanner"
+    "pm2-debug:delete": "pm2 delete NSEFutureTop20StockScanner",
+    "git": "git init && git add . && git commit -m \"first commit\" && git branch -M main && git remote add origin git@github.com:tryambak05/TradDetector-NSEStocks.git && git push -u origin main"
   },
   "keywords": [],
   "author": "",
